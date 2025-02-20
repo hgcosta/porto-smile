@@ -447,8 +447,10 @@
 }
 
 .cuidados-tratamentos {
+  padding: 90px 0 0 0;
   .content-cuidados {
     display: flex;
+    align-items: center;
     .col-info {
       width: 50%;
       h3 {
@@ -478,6 +480,9 @@
           color: #fff;
         }
       }
+    }
+    .col-carrosel {
+      width: 50%;
     }
   }
 }

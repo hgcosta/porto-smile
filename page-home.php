@@ -120,7 +120,28 @@
             <a href="">Agendar avaliação gratuita</a>
         </div>
         <div class="col-carrosel">
-            a
+        <div class="owl-carousel owl-theme">
+            <div class="item">
+                <a href="">
+                    <img src="<?php echo get_stylesheet_directory_uri(); ?>/assets/img/carrosel-cuidado-01.png" alt="">
+                </a>
+            </div>
+            <div class="item">
+                <a href="">
+                    <img src="<?php echo get_stylesheet_directory_uri(); ?>/assets/img/carrosel-cuidado-02.png" alt="">
+                </a>
+            </div>
+            <div class="item">
+                <a href="">
+                    <img src="<?php echo get_stylesheet_directory_uri(); ?>/assets/img/carrosel-cuidado-03.png" alt="">
+                </a>
+            </div>
+            <div class="item">
+                <a href="">
+                    <img src="<?php echo get_stylesheet_directory_uri(); ?>/assets/img/carrosel-cuidado-02.png" alt="">
+                </a>
+            </div>
+        </div>
         </div>
     </div>
 </section>
@@ -152,28 +173,30 @@
             </div>
         </article>
     </div>
-</section>
-<section class="alinhadores">
-    <div class="container content-alinhadores">
-        <div class="col-info">
-            <h3>Alinhadores invisíveis</h3>
-            <p>São dispositivos ortodônticos transparentes, feitos de plástico resistente e personalizado para corrigir desalinhamentos dentários. São uma alternativa discreta aos aparelhos fixos tradicionais e têm ganho popularidade devido à sua eficiência e conforto.</p>
-            <a href="">Saiba mais</a>
-            <article class="alinhadores-item">
-                <h5>Testemunho de paciente</h5>
-                <p>Texto falando sobre a experiência de uso</p>
-                <span>Nome do paciente</span>
-            </article>
-            <article class="alinhadores-item-2">
-                <h5>Testemunho de paciente</h5>
-                <p>Texto falando sobre a experiência de uso</p>
-                <span>Nome do paciente</span>
-            </article>
-        </div>
-        <div class="col-img">
-            <img src="<?php echo get_stylesheet_directory_uri(); ?>/assets/img/img-alinhamento.png" alt="">
-        </div>
-    </div>
-</section>
+</section>,
+<?php include 'alinhadores.php';?>
 <?php include 'instagram.php';?>
+<script>
+
+$('.owl-carousel').owlCarousel({
+    loop:true,
+    margin:10,
+    nav:false,
+    dots:false,
+    loop:true,
+    autoplay:true,
+    responsive:{
+        0:{
+            items:1
+        },
+        600:{
+            items:2
+        },
+        1000:{
+            items:3
+        }
+    }
+})
+</script>
+
 <?php get_footer()?>

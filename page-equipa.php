@@ -1,8 +1,8 @@
 <?php // Template Name: Equipa ?> 
 <?php get_header()?>
 <?php include 'menu.php';?>
-<section class="hero-equipa">
-    <div class="container content-equipa-hero">
+<section class="hero-interno">
+    <div class="container content-interno-hero">
         <h4>Conheça nossa</h4>
         <h5>Equipa</h5>
         <img id="icon-equipa01" src="<?php echo get_stylesheet_directory_uri(); ?>/assets/icons/equipa/equipa-icon-01.png" alt="">

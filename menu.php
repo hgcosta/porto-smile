@@ -5,12 +5,12 @@
         </div>
         <nav>
             <ul class="list-unstyled">
-                <li><a href="">Home</a></li>
-                <li><a href="">Serviços</a></li>
-                <li><a href="">Depoimentos</a></li>
-                <li><a href="">Equipa</a></li>
-                <li><a href="">Blog</a></li>
-                <li><a href="">Contato</a></li>
+                <li><a href="<?php bloginfo('url') ?>/home">Home</a></li>
+                <li><a href="<?php bloginfo('url') ?>/servicos">Serviços</a></li>
+                <li><a href="<?php bloginfo('url') ?>/depoimentos">Depoimentos</a></li>
+                <li><a href="<?php bloginfo('url') ?>/equipa">Equipa</a></li>
+                <li><a href="<?php bloginfo('url') ?>/blog">Blog</a></li>
+                <li><a href="<?php bloginfo('url') ?>/contato">Contato</a></li>
                 <li class="agendar"><a href="">Agendar consulta</a></li>
             </ul>
         </nav>

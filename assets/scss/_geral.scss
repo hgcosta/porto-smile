@@ -1,0 +1,49 @@
+.hero-interno {
+  background-color: #319689;
+  height: 204px;
+  .content-interno-hero {
+    padding-top: 87px;
+    padding-bottom: 25px;
+    position: relative;
+    h4 {
+      color: #e8eee9;
+      font-size: 20px;
+      font-family: p-semibold;
+      margin-bottom: 0;
+    }
+    h5 {
+      color: #e8eee9;
+      font-family: p-semibold;
+      font-size: 50px;
+      margin-bottom: 0;
+    }
+  }
+  #icon-equipa01 {
+    position: absolute;
+    top: 46px;
+    left: 232px;
+    width: 47px;
+    height: 45px;
+  }
+  #icon-equipa02 {
+    position: absolute;
+    top: 90px;
+    left: 456px;
+    width: 103px;
+    height: 101px;
+  }
+  #icon-equipa03 {
+    position: absolute;
+    top: 30px;
+    left: 762px;
+    width: 82px;
+    height: 79px;
+  }
+  #icon-equipa04 {
+    position: absolute;
+    top: 110px;
+    left: 1018px;
+    width: 82px;
+    height: 79px;
+  }
+}
