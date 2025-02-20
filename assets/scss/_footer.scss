@@ -1,0 +1,209 @@
+footer {
+  background-color: #282d20;
+  padding-top: 77px;
+  .content-footer-top {
+    display: flex;
+    align-items: flex-end;
+    padding: 0px;
+    position: relative;
+    padding-bottom: 20px;
+    &::after {
+      content: "";
+      width: 100%;
+      height: 2px;
+      background-color: #4c573d;
+      margin-top: 20px;
+      position: absolute;
+      top: 133px;
+    }
+    .col-info-logo {
+      width: 33%;
+      img {
+        margin-bottom: 32px;
+      }
+      p {
+        color: #f4f4f4;
+        font-family: p-medium;
+        font-size: 14px;
+        margin-bottom: 0;
+        max-width: 300px;
+      }
+    }
+    .col-contato {
+      width: 33%;
+      padding-left: 60px;
+      h4 {
+        font-family: p-bold;
+        color: #f4f4f4;
+        font-size: 14px;
+        margin-bottom: 8px;
+      }
+      ul {
+        margin-bottom: 0;
+        li:nth-child(1) {
+          margin-bottom: 8px;
+        }
+        li {
+          color: #f4f4f4;
+          font-family: p-regular;
+          font-size: 14px;
+          a {
+            color: #f4f4f4;
+            text-decoration: none;
+            font-family: p-regular;
+            font-size: 14px;
+          }
+        }
+      }
+    }
+    .col-endereco {
+      width: 33%;
+      address {
+        margin-bottom: 0;
+        a {
+          text-decoration: none;
+        }
+      }
+      h4 {
+        font-family: p-bold;
+        color: #f4f4f4;
+        font-size: 14px;
+        margin-bottom: 8px;
+      }
+      ul {
+        li {
+          color: #f4f4f4;
+          font-family: p-regular;
+          font-size: 14px;
+
+          a {
+            color: #f4f4f4;
+            text-decoration: none;
+            font-family: p-regular;
+            font-size: 14px;
+          }
+        }
+      }
+    }
+  }
+  .content-footer-bottom {
+    display: flex;
+    padding: 20px 0 80px 0;
+
+    .col-horario {
+      width: 33%;
+      h4 {
+        font-family: p-bold;
+        color: #f4f4f4;
+        font-size: 14px;
+        margin-bottom: 12px;
+      }
+      ul {
+        margin-bottom: 0;
+        li:nth-child(1) {
+          margin-bottom: 8px;
+        }
+        li {
+          color: #f4f4f4;
+          font-family: p-regular;
+          font-size: 14px;
+          a {
+            color: #f4f4f4;
+            text-decoration: none;
+            font-family: p-regular;
+            font-size: 14px;
+          }
+        }
+      }
+      a {
+        background-color: #e3cf88;
+        color: #282d20;
+        font-family: p-medium;
+        font-size: 16px;
+        padding: 10px 16px;
+        display: inline-block;
+        margin-top: 20px;
+        border-radius: 23px;
+        text-decoration: none;
+        transition: all ease-in-out 0.5s;
+        border: solid 1px #e3cf88;
+        &:hover {
+          background-color: #282d20;
+          color: #fff;
+        }
+      }
+    }
+    .col-mapa {
+      width: 33%;
+      padding-left: 60px;
+
+      h4 {
+        font-family: p-bold;
+        color: #f4f4f4;
+        font-size: 14px;
+        margin-bottom: 12px;
+      }
+      ul {
+        margin-bottom: 0;
+        li {
+          color: #f4f4f4;
+          font-family: p-regular;
+          font-size: 14px;
+          margin-bottom: 7px;
+          a {
+            color: #f4f4f4;
+            text-decoration: none;
+            font-family: p-regular;
+            font-size: 14px;
+          }
+        }
+      }
+    }
+    .col-termos {
+      width: 33%;
+      h4 {
+        font-family: p-bold;
+        color: #f4f4f4;
+        font-size: 14px;
+
+        margin-bottom: 12px;
+      }
+      ul {
+        margin-bottom: 0;
+
+        li {
+          color: #f4f4f4;
+          font-family: p-regular;
+          font-size: 14px;
+          margin-bottom: 7px;
+          a {
+            color: #f4f4f4;
+            text-decoration: none;
+            font-family: p-regular;
+            font-size: 14px;
+          }
+        }
+      }
+      .item-social {
+        margin-top: 20px;
+      }
+      .social {
+        display: flex;
+        li:nth-child(2) {
+          margin: 0 12px;
+        }
+      }
+    }
+  }
+  aside {
+    text-align: center;
+    background-color: #343b29;
+    padding: 12px;
+    p {
+      color: #ffffff;
+      font-family: p-regular;
+      font-size: 12px;
+      margin-bottom: 0;
+    }
+  }
+}

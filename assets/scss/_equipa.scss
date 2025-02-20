@@ -1,0 +1,124 @@
+.hero-equipa {
+  background-color: #319689;
+  height: 204px;
+  .content-equipa-hero {
+    padding-top: 87px;
+    padding-bottom: 25px;
+    position: relative;
+    h4 {
+      color: #e8eee9;
+      font-size: 20px;
+      font-family: p-semibold;
+      margin-bottom: 0;
+    }
+    h5 {
+      color: #e8eee9;
+      font-family: p-semibold;
+      font-size: 50px;
+      margin-bottom: 0;
+    }
+  }
+  #icon-equipa01 {
+    position: absolute;
+    top: 46px;
+    left: 232px;
+    width: 47px;
+    height: 45px;
+  }
+  #icon-equipa02 {
+    position: absolute;
+    top: 90px;
+    left: 456px;
+    width: 103px;
+    height: 101px;
+  }
+  #icon-equipa03 {
+    position: absolute;
+    top: 30px;
+    left: 762px;
+    width: 82px;
+    height: 79px;
+  }
+  #icon-equipa04 {
+    position: absolute;
+    top: 110px;
+    left: 1018px;
+    width: 82px;
+    height: 79px;
+  }
+}
+
+.equipa-page {
+  padding: 44px 0 0 0;
+  .content-equipa {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    .item:nth-child(even) {
+      flex-direction: row-reverse;
+      .col-img {
+        margin-left: 60px;
+      }
+    }
+    .item:nth-child(odd) {
+      .col-img {
+        margin-right: 60px;
+      }
+    }
+    .item {
+      padding: 90px 66px;
+      background-color: #e8eee9;
+      border-radius: 16px;
+      width: 1000px;
+      display: flex;
+      margin-bottom: 25px;
+      .col-img {
+        .img-section {
+          background-color: #9ad1ca;
+          width: 274px;
+          border-radius: 8px;
+
+          display: flex;
+          justify-content: flex-end;
+        }
+
+        img {
+          width: 267px;
+          height: 337px;
+          object-fit: cover;
+          border-radius: 8px;
+        }
+      }
+      .col-info {
+        width: 733px;
+        h3 {
+          color: #030303;
+          font-size: 30px;
+          margin-bottom: 12px;
+          font-family: p-semibold;
+        }
+        p {
+          color: #030303;
+          font-size: 16px;
+          font-family: p-medium;
+          width: 460px;
+        }
+        a {
+          border-radius: 23px;
+          background-color: #36a395;
+          display: inline-block;
+          color: #ffffff;
+          font-size: 16px;
+          font-family: p-medium;
+          padding: 10px 16px;
+          text-decoration: none;
+          transition: all ease-in-out 0.5s;
+          &:hover {
+            background-color: #e3cf88;
+            color: #282d20;
+          }
+        }
+      }
+    }
+  }
+}

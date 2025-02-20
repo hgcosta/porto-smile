@@ -1,0 +1,29 @@
+@import "responsivo";
+@import "mixins";
+@import "home";
+@import "geral";
+@import "header";
+@import "footer";
+@import "equipa";
+
+html {
+  scroll-behavior: smooth;
+}
+@font-face {
+  font-family: p-medium;
+  src: url(../css/fonts/Poppins-Medium.ttf);
+}
+
+@font-face {
+  font-family: p-semibold;
+  src: url(../css/fonts/Poppins-SemiBold.ttf);
+}
+
+@font-face {
+  font-family: p-regular;
+  src: url(../css/fonts/Poppins-Regular.ttf);
+}
+@font-face {
+  font-family: p-bold;
+  src: url(../css/fonts/Poppins-Bold.ttf);
+}

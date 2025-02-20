@@ -1,0 +1,50 @@
+header {
+  background-color: #282d20;
+  padding: 0.5rem 0;
+  height: 80px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  .content-header {
+    display: flex;
+    justify-content: space-between;
+    .logo {
+      img {
+        width: 120px;
+        margin-top: 0.95rem;
+      }
+    }
+    nav {
+      display: flex;
+      ul {
+        display: flex;
+        align-items: center;
+        margin-bottom: 0;
+
+        li {
+          margin: 0 12px;
+          a {
+            font-family: p-medium;
+            color: #eaf0e1;
+            font-size: 0.85rem;
+            text-decoration: none;
+          }
+        }
+        .agendar {
+          a {
+            color: #282d20;
+            text-decoration: none;
+            background-color: #e3cf88;
+            border-radius: 23px;
+            padding: 10px 20px;
+            transition: all ease-in-out 0.5s;
+            &:hover {
+              background-color: #ffefb8;
+            }
+          }
+        }
+      }
+    }
+  }
+}

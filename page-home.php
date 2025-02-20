@@ -1,0 +1,179 @@
+<?php // Template Name: Home ?> 
+<?php get_header()?>
+<?php include 'menu.php';?>
+<section class="hero-home">
+    <div class="container content-hero">
+        <div class="col-info">
+            <h3>Nossa missão é</h3>
+            <h2>fazer-te sorrir!</h2>
+            <p>Cuidando do seu sorriso e bem-estar com excelência em odontologia e estética.</p>
+            <a href="" class="agendar-cta">Agendar avaliação gratuita</a>
+        </div>
+        <div class="col-img">
+            <img src="<?php echo get_stylesheet_directory_uri(); ?>/assets/img/hero.png" alt="Nossa missão é fazer-te sorrir!">
+        </div>
+    </div>
+    <div class="container content-info-hero">
+        <a href="">
+            <article class="item">
+                <h4>Agende uma avaliação gratuita</h4>
+                <p>Avaliação gratuita para todos os tipos de procedimento</p>
+                <img src="<?php echo get_stylesheet_directory_uri(); ?>/assets/icons/seta-hero.svg" alt="arrow click">
+            </article>
+        </a>
+        <a href="">
+            <article class="item">
+                <h4>Serviços</h4>
+                <p>Confira os serviços ofertados</p>
+                <img src="<?php echo get_stylesheet_directory_uri(); ?>/assets/icons/seta-hero.svg" alt="arrow click">
+            </article>
+        </a>
+        <a href="">
+            <article class="item">
+                <h4>Equipa de especialistas</h4>
+                <p>Texto curto aqui sobre especialistas</p>
+                <img src="<?php echo get_stylesheet_directory_uri(); ?>/assets/icons/seta-hero.svg" alt="arrow click">
+            </article>
+        </a>
+    </div>
+</section>
+<section class="info-transforme">
+    <div class="container content-transform">
+        <div class="col-double">
+            <div class="col-infos-double">
+                <article>
+                    <h4>+20</h4>
+                    <p>Anos de experiência</p>
+                    <img src="<?php echo get_stylesheet_directory_uri(); ?>/assets/icons/seta-hero.svg" alt="arrow click">
+                </article>
+                <article>
+                    <h4>+10k</h4>
+                    <p>Clientes satisfeitos</p>
+                    <img src="<?php echo get_stylesheet_directory_uri(); ?>/assets/icons/seta-hero.svg" alt="arrow click">
+                </article>
+            </div>
+            <div class="col-img-double">
+                <img src="<?php echo get_stylesheet_directory_uri(); ?>/assets/img/img-transforme.png" alt="">
+            </div>
+        </div>
+        <div class="col-info">
+            <h3>Transforme seu sorriso!</h3>
+            <p>Oferecemos tratamentos odontológicos personalizados que dão além das suas expectativas.</p>
+            <a href="">Agendar avaliação gratuita</a>
+        </div>
+    </div>
+    <aside class="infos-servicos container">
+        <a href="">
+            <article>
+                <h5>Medicina </br>dentária</h5>
+                <img class="icon-servico" src="<?php echo get_stylesheet_directory_uri(); ?>/assets/icons/dentaria-icon.png" alt="Medicina dentária">
+                <p>Texto curto sobre essa modalidade texto curso sobre essa modalidade</p>
+                <img class="arrow" src="<?php echo get_stylesheet_directory_uri(); ?>/assets/icons/seta-hero.svg" alt="" class="icon-seta">
+            </article>
+        </a>
+        <a href="">
+            <article>
+                <h5>Ortodontia</h5>
+                <img class="icon-servico" src="<?php echo get_stylesheet_directory_uri(); ?>/assets/icons/ortodontia-icon.png" alt="Ortodontia">
+                <p>Texto curto sobre essa modalidade texto curso sobre essa modalidade</p>
+                <img class="arrow"  src="<?php echo get_stylesheet_directory_uri(); ?>/assets/icons/seta-hero.svg" alt="" class="icon-seta">
+            </article>
+        </a>
+        <a href="">
+            <article>
+                <h5>Periodontologia</h5>
+                <img class="icon-servico" src="<?php echo get_stylesheet_directory_uri(); ?>/assets/icons/periodontologia-icon.png" alt="Periodontologia">
+                <p>Texto curto sobre essa modalidade texto curso sobre essa modalidade</p>
+                <img class="arrow"  src="<?php echo get_stylesheet_directory_uri(); ?>/assets/icons/seta-hero.svg" alt="" class="icon-seta">
+            </article>
+        </a>
+       <a href="">
+        <article>
+            <h5>Endodontia</h5>
+            <img class="icon-servico" src="<?php echo get_stylesheet_directory_uri(); ?>/assets/icons/endon-icon.png" alt="Endodontia">
+            <p>Texto curto sobre essa modalidade texto curso sobre essa modalidade</p>
+            <img class="arrow"  src="<?php echo get_stylesheet_directory_uri(); ?>/assets/icons/seta-hero.svg" alt="" class="icon-seta">
+        </article>
+       </a>
+       <a href="">
+        <article>
+            <h5>Estetica fácial</h5>
+            <img class="icon-servico" src="<?php echo get_stylesheet_directory_uri(); ?>/assets/icons/estetica-icon.png" alt="Estetica fácial">
+            <p>Texto curto sobre essa modalidade texto curso sobre essa modalidade</p>
+            <img class="arrow"  src="<?php echo get_stylesheet_directory_uri(); ?>/assets/icons/seta-hero.svg" alt="" class="icon-seta">
+        </article>
+       </a>
+    </aside>
+</section>
+<section class="chamada-confie">
+    <div class="container content-chamada">
+        <h3>Confie no seu sorriso!</h3>
+        <p>A Porto Smile oferece a melhor experiência em tratamentos odontológicos e estéticos, sempre priorizando o bem-estar de nossos pacientes. Contamos com uma equipe especializada e equipamentos de última geração para garantir resultados excepcionais.</p>
+        <a href="">Agendar avaliação gratuita</a>
+    </div>
+</section>
+<section class="cuidados-tratamentos">
+    <div class="content-cuidados container">
+        <div class="col-info">
+            <h3>Cuidados com tratamentos</h3>
+            <p>Todos os tratamentos são realizados exclusivamente por médicos qualificados, garantindo segurança e resultados naturais.</p>
+            <a href="">Agendar avaliação gratuita</a>
+        </div>
+        <div class="col-carrosel">
+            a
+        </div>
+    </div>
+</section>
+<section class="equipa">
+    <h3>Equipa</h3>
+    <div class="container contet-equipa">
+        <article>
+            <img class="img-equipa" src="<?php echo get_stylesheet_directory_uri(); ?>/assets/img/equipa-01.png" alt="">
+            <div class="legenda">
+                <h5>Nome do profissional</h5>
+                <p>Texto curto aqui sobre o especialista. Texto curto aqui sobre o especialista</p>
+                <img class="seta" src="<?php echo get_stylesheet_directory_uri(); ?>/assets/icons/seta-hero.svg" alt="">
+            </div>
+        </article>
+        <article>
+            <img class="img-equipa" src="<?php echo get_stylesheet_directory_uri(); ?>/assets/img/equipa-02.png" alt="">
+            <div class="legenda">
+                <h5>Nome do profissional</h5>
+                <p>Texto curto aqui sobre o especialista. Texto curto aqui sobre o especialista</p>
+                <img class="seta" src="<<?php echo get_stylesheet_directory_uri(); ?>/assets/icons/seta-hero.svg" alt="">
+            </div>
+        </article>
+        <article>
+            <img class="img-equipa" src="<?php echo get_stylesheet_directory_uri(); ?>/assets/img/equipa-03.png" alt="">
+            <div class="legenda">
+                <h5>Nome do profissional</h5>
+                <p>Texto curto aqui sobre o especialista. Texto curto aqui sobre o especialista</p>
+                <img class="seta" src="<?php echo get_stylesheet_directory_uri(); ?>/assets/icons/seta-hero.svg" alt="">
+            </div>
+        </article>
+    </div>
+</section>
+<section class="alinhadores">
+    <div class="container content-alinhadores">
+        <div class="col-info">
+            <h3>Alinhadores invisíveis</h3>
+            <p>São dispositivos ortodônticos transparentes, feitos de plástico resistente e personalizado para corrigir desalinhamentos dentários. São uma alternativa discreta aos aparelhos fixos tradicionais e têm ganho popularidade devido à sua eficiência e conforto.</p>
+            <a href="">Saiba mais</a>
+            <article class="alinhadores-item">
+                <h5>Testemunho de paciente</h5>
+                <p>Texto falando sobre a experiência de uso</p>
+                <span>Nome do paciente</span>
+            </article>
+            <article class="alinhadores-item-2">
+                <h5>Testemunho de paciente</h5>
+                <p>Texto falando sobre a experiência de uso</p>
+                <span>Nome do paciente</span>
+            </article>
+        </div>
+        <div class="col-img">
+            <img src="<?php echo get_stylesheet_directory_uri(); ?>/assets/img/img-alinhamento.png" alt="">
+        </div>
+    </div>
+</section>
+<?php include 'instagram.php';?>
+<?php get_footer()?>
