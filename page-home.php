@@ -120,28 +120,28 @@
             <a href="">Agendar avaliação gratuita</a>
         </div>
         <div class="col-carrosel">
-        <div class="owl-carousel owl-theme">
-            <div class="item">
-                <a href="">
-                    <img src="<?php echo get_stylesheet_directory_uri(); ?>/assets/img/carrosel-cuidado-01.png" alt="">
-                </a>
+            <div class="owl-carousel owl-theme">
+                <div class="item">
+                    <a href="">
+                        <img src="<?php echo get_stylesheet_directory_uri(); ?>/assets/img/carrosel-cuidado-01.png" alt="">
+                    </a>
+                </div>
+                <div class="item">
+                    <a href="">
+                        <img src="<?php echo get_stylesheet_directory_uri(); ?>/assets/img/carrosel-cuidado-02.png" alt="">
+                    </a>
+                </div>
+                <div class="item">
+                    <a href="">
+                        <img src="<?php echo get_stylesheet_directory_uri(); ?>/assets/img/carrosel-cuidado-03.png" alt="">
+                    </a>
+                </div>
+                <div class="item">
+                    <a href="">
+                        <img src="<?php echo get_stylesheet_directory_uri(); ?>/assets/img/carrosel-cuidado-02.png" alt="">
+                    </a>
+                </div>
             </div>
-            <div class="item">
-                <a href="">
-                    <img src="<?php echo get_stylesheet_directory_uri(); ?>/assets/img/carrosel-cuidado-02.png" alt="">
-                </a>
-            </div>
-            <div class="item">
-                <a href="">
-                    <img src="<?php echo get_stylesheet_directory_uri(); ?>/assets/img/carrosel-cuidado-03.png" alt="">
-                </a>
-            </div>
-            <div class="item">
-                <a href="">
-                    <img src="<?php echo get_stylesheet_directory_uri(); ?>/assets/img/carrosel-cuidado-02.png" alt="">
-                </a>
-            </div>
-        </div>
         </div>
     </div>
 </section>

@@ -60,3 +60,15 @@ header {
     }
   }
 }
+
+.page-template-page-servicos {
+  nav {
+    ul {
+      li:nth-child(2) {
+        a {
+          text-decoration: underline !important;
+        }
+      }
+    }
+  }
+}

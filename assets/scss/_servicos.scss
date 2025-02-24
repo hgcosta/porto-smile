@@ -1,0 +1,108 @@
+.servicos-destaque {
+  padding: 40px 0 56px 0;
+  .content-servico-destaque {
+    background-color: #e8eee9;
+    border-radius: 16px;
+    padding: 51px 60px;
+  }
+  .nav {
+    width: 198px;
+    margin-right: 60px;
+  }
+  .content-servicos {
+    display: flex;
+  }
+  .content-flex {
+    display: flex;
+    align-items: center;
+  }
+  .item-nav {
+    border: none !important;
+    background-color: #cee0d3;
+    border-radius: 8px !important;
+    color: #030303 !important;
+    font-size: 14px !important;
+    padding: 15px 10px;
+    margin-bottom: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-family: p-medium;
+    width: 198px;
+    height: 71px;
+    outline: none !important;
+    border: none !important;
+    p {
+      margin-bottom: 0;
+    }
+  }
+  .nav-pills {
+    .active {
+      background-color: #9ad1ca !important;
+      color: #030303 !important;
+      border: none !important;
+      outline: none !important;
+    }
+    .actiove:focus {
+      outline: none !important;
+      border: none !important;
+    }
+  }
+  .tab-content {
+    h4 {
+      color: #030303;
+      font-family: p-semibold;
+      font-size: 30px;
+      margin-bottom: 12px;
+    }
+    p {
+      color: #030303;
+      font-family: p-medium;
+      font-size: 16px;
+      margin-bottom: 0;
+      width: 460px;
+    }
+    .agendar {
+      margin-top: 22px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      width: 460px;
+
+      .btn-agendar {
+        color: #fff;
+        background-color: #36a395;
+        border-radius: 23px;
+        font-family: p-medium;
+        font-size: 16px;
+        padding: 10px 16px;
+        text-decoration: none;
+        transition: all 0.3s ease-in-out;
+        &:hover {
+          background-color: #2a8c7f;
+        }
+      }
+      .link-saiba {
+        color: #030303;
+        font-size: 14px;
+        text-decoration: underline;
+        font-family: p-medium;
+      }
+    }
+  }
+}
+.rotina {
+  padding: 93px 0;
+  h3 {
+    color: #030303;
+    font-family: p-semibold;
+    font-size: 30px;
+    text-align: center;
+    margin-bottom: 30px;
+  }
+  .rotinas-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+}
