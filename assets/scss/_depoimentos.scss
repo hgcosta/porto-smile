@@ -1,0 +1,35 @@
+.depoimentos-page-section {
+  background-color: #ecf4ee;
+  padding: 85px 0 20px 0;
+  .ver-mais {
+    margin-top: 25px;
+    display: flex;
+    justify-content: center;
+    a {
+      background-color: #e3cf88;
+      padding: 10px 16px;
+      border-radius: 23px;
+      font-family: p-medium;
+      font-size: 16px;
+      color: #282d20;
+      text-decoration: none;
+      transition: all ease-in-out 0.5s;
+      display: inline-block;
+      &:hover {
+        background-color: #030303;
+        color: #fff;
+      }
+    }
+  }
+}
+.info-depoimentos {
+  padding-top: 15px;
+  background-color: #ecf4ee;
+  h3 {
+    color: #030303;
+    font-size: 30px;
+    font-family: p-semibold;
+    margin-bottom: 0;
+    text-align: center;
+  }
+}

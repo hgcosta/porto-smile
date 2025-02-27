@@ -1,0 +1,253 @@
+.harmonizacao-section {
+  padding: 60px 0 40px 0;
+  background-color: #e8eee9;
+  .content-harmonizacao {
+    display: flex;
+    align-items: center;
+    margin-bottom: 40px;
+    .col-img {
+      padding-right: 60px;
+      img {
+        width: 267px;
+        height: 337px;
+      }
+    }
+    .col-info {
+      h3 {
+        color: #030303;
+        font-size: 30px;
+        font-family: p-semibold;
+        margin-bottom: 15px;
+      }
+      p {
+        color: #030303;
+        font-family: p-medium;
+        font-size: 16px;
+        margin-bottom: 0;
+        width: 460px;
+      }
+    }
+  }
+  .contet-harmonizacao-bottom {
+    h4 {
+      color: #030303;
+      font-size: 18px;
+      font-family: p-semibold;
+      margin-bottom: 15px;
+    }
+    .chamada {
+      font-size: 12px;
+      font-family: p-medium;
+      color: #030303;
+      margin-bottom: 0;
+      margin-top: 25px;
+    }
+    .content-article-item {
+      display: flex;
+      justify-content: space-between;
+      article {
+        background-color: #ecf4ee;
+        border-radius: 8px;
+        height: 165px;
+        width: 198px;
+        padding: 12px;
+        img {
+          width: 32px;
+          height: 32px;
+          margin-bottom: 7px;
+        }
+        p {
+          color: #030303;
+          font-size: 14px;
+          font-family: p-regular;
+          margin-bottom: 12px;
+        }
+      }
+    }
+  }
+}
+
+.info-procedimentos {
+  padding: 60px 0;
+  background-color: #f5f5f5;
+  h3 {
+    text-align: center;
+    color: #030303;
+    font-size: 30px;
+    font-family: p-semibold;
+  }
+  .chamada {
+    text-align: center;
+    width: 580px;
+    font-family: 16px;
+    margin: 1rem auto;
+    font-family: p-medium;
+    margin-bottom: 40px;
+  }
+  .content-procedimento-destaque {
+    background-color: #e8eee9;
+    padding: 60px;
+    border-radius: 16px;
+  }
+  .nav {
+    width: 198px;
+    margin-right: 60px;
+  }
+  .content-servicos {
+    display: flex;
+  }
+  .content-flex {
+    display: flex;
+    align-items: center;
+  }
+  .item-nav {
+    border: none !important;
+    background-color: #cee0d3;
+    border-radius: 8px !important;
+    color: #030303 !important;
+    font-size: 14px !important;
+    padding: 15px 10px;
+    margin-bottom: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-family: p-medium;
+    width: 198px;
+    height: 71px;
+    outline: none !important;
+    border: none !important;
+    p {
+      margin-bottom: 0;
+      text-align: left;
+    }
+  }
+  .nav-pills {
+    .active {
+      background-color: #9ad1ca !important;
+      color: #030303 !important;
+      border: none !important;
+      outline: none !important;
+    }
+    .actiove:focus {
+      outline: none !important;
+      border: none !important;
+    }
+  }
+  .tab-content {
+    h4 {
+      color: #030303;
+      font-family: p-semibold;
+      font-size: 30px;
+      margin-bottom: 12px;
+    }
+    p {
+      color: #030303;
+      font-family: p-medium;
+      font-size: 16px;
+      margin-bottom: 0;
+      width: 460px;
+    }
+    img {
+      width: 456px;
+      height: 199px;
+      object-fit: cover;
+      border-radius: 7px;
+      margin-top: 20px;
+    }
+    .agendar {
+      margin-top: 22px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      width: 460px;
+
+      .btn-agendar {
+        color: #fff;
+        background-color: #36a395;
+        border-radius: 23px;
+        font-family: p-medium;
+        font-size: 16px;
+        padding: 10px 16px;
+        text-decoration: none;
+        transition: all 0.3s ease-in-out;
+        &:hover {
+          background-color: #2a8c7f;
+        }
+      }
+      .link-saiba {
+        color: #030303;
+        font-size: 14px;
+        text-decoration: underline;
+        font-family: p-medium;
+      }
+    }
+  }
+}
+.depoimentos-estetica {
+  padding: 60px 0 0 0;
+  background-color: #f5f5f5;
+  .owl-theme .owl-dots .owl-dot.active span,
+  .owl-theme .owl-dots .owl-dot:hover span {
+    width: 12px;
+    height: 12px;
+    background-color: transparent;
+    border: solid 1px #e3cf88;
+  }
+  .owl-theme .owl-dots .owl-dot span {
+    width: 12px;
+    height: 12px;
+    background-color: transparent;
+    border: solid 1px #e3cf88;
+    background-color: #e3cf88;
+  }
+  .owl-dot .active {
+    background-color: #e3cf88 !important;
+  }
+  h3 {
+    text-align: center;
+    color: #030303;
+    font-size: 30px;
+    font-family: p-semibold;
+    margin-bottom: 15px;
+  }
+  .content-depoimentos {
+    background: url("../img/bg-alinhadores.png");
+    background-size: cover;
+    padding: 113px 0;
+    .item {
+      padding: 14px;
+      border: solid 2px #9ad1ca;
+      border-radius: 8px;
+      width: 322px;
+      height: 233px;
+      position: relative;
+      h4 {
+        color: #ffffff;
+        font-size: 14px;
+        font-family: p-medium;
+        margin-bottom: 15px;
+      }
+      p {
+        color: #ffffff;
+        font-family: p-regular;
+        margin-bottom: 0;
+        font-size: 12px;
+      }
+      .nome-depoimentos {
+        position: absolute;
+        bottom: 14px;
+        right: 14px;
+        strong {
+          color: #dae9de;
+          font-family: p-regular;
+          font-size: 12px;
+        }
+        span {
+          color: #dae9de;
+          font-family: p-regular;
+          font-size: 12px;
+        }
+      }
+    }
+  }
+}

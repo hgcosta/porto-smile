@@ -72,3 +72,14 @@ header {
     }
   }
 }
+.page-template-page-estetica {
+  nav {
+    ul {
+      li:nth-child(5) {
+        a {
+          text-decoration: underline !important;
+        }
+      }
+    }
+  }
+}
