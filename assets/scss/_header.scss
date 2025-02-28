@@ -83,3 +83,27 @@ header {
     }
   }
 }
+
+.page-template-page-depoimentos {
+  nav {
+    ul {
+      li:nth-child(3) {
+        a {
+          text-decoration: underline !important;
+        }
+      }
+    }
+  }
+}
+.single-post,
+.page-template-page-blog {
+  nav {
+    ul {
+      li:nth-child(6) {
+        a {
+          text-decoration: underline !important;
+        }
+      }
+    }
+  }
+}

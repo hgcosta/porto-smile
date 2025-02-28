@@ -21,6 +21,29 @@
 </div>
 <section class="info-depoimentos">
     <h3>Depoimentos</h3>
+    <div class="depoimentos-info-geral">
+        <div class="container content-depoimentos-info-geral">
+            <div class="col-info">
+                <div class="itens-principal">
+                    <h4>Depoimentos</h4>
+                    <p>Um sorriso renovado que encheu de felicidade a D. Teresa e a todos à sua volta. Veja como este momento transformou a sua vida!</p>
+                </div>
+                <div class="item-info-01">
+                    <h5>Confiança ao sorrir</h5>
+                    <p>O sorriso da D. Teresa voltou e com ele, a confiança de sorrir e de falar em público sem tapar a boca com a mão.</p>
+                    <span>D. Teresa</span>
+                </div>
+                <div class="item-info-02">
+                    <h5>Confiança na Porto Smile Clinic</h5>
+                    <p>O Dr. Elton põe as pessoas à vontade. É muito gentil e explica tudo muito bem.</p>
+                    <span>D. Teresa</span>
+                </div>
+            </div>
+            <div class="col-video">
+                <a href=""><img src="<?php echo get_stylesheet_directory_uri(); ?>/assets/img/depoimentos-img.png" alt=""></a>
+            </div>
+        </div>
+    </div>
 </section>
 <?php include 'instagram.php';?>
 

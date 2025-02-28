@@ -32,4 +32,107 @@
     margin-bottom: 0;
     text-align: center;
   }
+  .depoimentos-info-geral {
+    background: url("../img/bg-alinhadores.png");
+    background-size: cover;
+    padding: 45px 0;
+    margin-top: 20px;
+
+    .content-depoimentos-info-geral {
+      display: flex;
+      align-items: center;
+    }
+    .col-info {
+      position: relative;
+      width: 50%;
+      .itens-principal {
+        h4 {
+          color: #ffffff;
+          font-family: p-semibold;
+          font-size: 30px;
+          margin-bottom: 20px;
+        }
+        p {
+          color: #ffffff;
+          font-family: 16px;
+          font-family: p-medium;
+          width: 369px;
+          margin-bottom: 0;
+        }
+      }
+      .item-info-01 {
+        width: 198px;
+        height: 199px;
+        position: absolute;
+        border: solid 2px #9ad1ca;
+        border-radius: 8px;
+        padding: 12px;
+        background-color: #36a39587;
+        top: -140px;
+        right: -195px;
+        h5 {
+          font-size: 14px;
+          font-family: p-medium;
+          color: #ffffff;
+          margin-bottom: 15px;
+        }
+        p {
+          color: #ffffff;
+          font-size: 12px;
+          font-family: p-regular;
+          margin-bottom: 0;
+        }
+        span {
+          color: #dae9de;
+          font-size: 12px;
+          font-family: p-regular;
+          position: absolute;
+          bottom: 12px;
+          right: 12px;
+        }
+      }
+      .item-info-02 {
+        width: 198px;
+        height: 199px;
+        position: absolute;
+        border: solid 2px #9ad1ca;
+        border-radius: 8px;
+        padding: 12px;
+        background-color: #36a39587;
+        bottom: -144px;
+        right: -295px;
+        h5 {
+          font-size: 14px;
+          font-family: p-medium;
+          color: #ffffff;
+          margin-bottom: 15px;
+        }
+        p {
+          color: #ffffff;
+          font-size: 12px;
+          font-family: p-regular;
+          margin-bottom: 0;
+        }
+        span {
+          color: #dae9de;
+          font-size: 12px;
+          font-family: p-regular;
+          position: absolute;
+          bottom: 12px;
+          right: 12px;
+        }
+      }
+    }
+    .col-video {
+      width: 500px;
+      display: flex;
+      justify-content: flex-end;
+      img {
+        width: 267px;
+        height: 476px;
+        object-fit: cover;
+        object-position: center;
+      }
+    }
+  }
 }
