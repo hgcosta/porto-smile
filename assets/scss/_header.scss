@@ -6,9 +6,15 @@ header {
   align-items: center;
   justify-content: space-between;
   width: 100%;
+  @include tablet {
+    padding: 25px 10px;
+  }
   .content-header {
     display: flex;
     justify-content: space-between;
+    @include tablet {
+      padding: 0;
+    }
     .logo {
       img {
         width: 120px;
@@ -17,6 +23,9 @@ header {
     }
     nav {
       display: flex;
+      @include pretablet {
+        display: none;
+      }
       ul {
         display: flex;
         align-items: center;
@@ -29,6 +38,9 @@ header {
             color: #eaf0e1;
             font-size: 0.85rem;
             text-decoration: none;
+            @include desktop {
+              font-size: 0.75rem;
+            }
           }
         }
         .agendar {
@@ -39,6 +51,10 @@ header {
             border-radius: 23px;
             padding: 10px 20px;
             transition: all ease-in-out 0.5s;
+            @include desktop {
+              padding: 5px 10px;
+              font-size: 0.75rem;
+            }
             &:hover {
               background-color: #ffefb8;
             }
@@ -106,4 +122,129 @@ header {
       }
     }
   }
+}
+.page-template-page-contato {
+  nav {
+    ul {
+      li:nth-child(7) {
+        a {
+          text-decoration: underline !important;
+        }
+      }
+    }
+  }
+}
+
+.menu-icon {
+  display: none;
+  @include pretablet {
+    width: 45px;
+    position: relative;
+    z-index: 2;
+    cursor: pointer;
+    display: block;
+    z-index: 9999;
+  }
+}
+.menu-icon__line {
+  height: 2px;
+  width: 40px;
+  display: block;
+  background-color: #d9d9d9;
+  margin-bottom: 7px;
+  cursor: pointer;
+  -webkit-transition: background-color 0.5s ease, -webkit-transform 0.2s ease;
+  transition: background-color 0.5s ease, -webkit-transform 0.2s ease;
+  transition: transform 0.2s ease, background-color 0.5s ease;
+  transition: transform 0.2s ease, background-color 0.5s ease,
+    -webkit-transform 0.2s ease;
+  border-radius: 3px;
+}
+.menu-icon__line-left {
+  width: 40px;
+  margin-top: 7px;
+}
+.menu-icon__line-right {
+  width: 40px;
+  margin-bottom: 0;
+}
+.overlay {
+  height: 100vh;
+  width: 0;
+  position: fixed;
+  z-index: 11111111;
+  top: 0;
+  left: 0;
+  background-color: #282d20f0;
+  // background-color:#fff;
+  overflow-x: hidden;
+  transition: 0.4s;
+  @include tablet {
+    height: 100vh;
+  }
+  a {
+    padding: 8px;
+    text-decoration: none;
+    font-size: 36px;
+    color: #fff;
+    display: block;
+    transition: 0.3s;
+    width: max-content;
+    margin-left: 4rem;
+    font-size: 3rem;
+    font-family: p-medium;
+
+    span {
+      color: #fff;
+      text-transform: uppercase;
+    }
+    @include tablet {
+      font-size: 1.5rem;
+      margin-left: 1rem;
+    }
+    &:hover {
+      color: #fff;
+    }
+    &:focus {
+      color: #fff;
+    }
+  }
+  .overlay-content {
+    position: relative;
+    top: 7%;
+    width: 100%;
+    text-align: left;
+    margin-top: 30px;
+    @include tablet {
+      top: 10%;
+    }
+    @include mobile {
+      top: 25%;
+    }
+  }
+  .closebtn {
+    position: absolute;
+    top: 20px;
+    right: 45px;
+    font-size: 60px;
+    @include tablet {
+      top: 0;
+      right: 10px;
+      font-size: 40px;
+    }
+  }
+}
+
+.menu-icon__line-left {
+  width: 38px;
+}
+.line-center {
+  width: 24px;
+  position: relative;
+  left: 13px;
+}
+.menu-icon__line-right {
+  width: 15px;
+  position: relative;
+  left: 21px;
 }

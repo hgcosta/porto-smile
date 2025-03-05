@@ -4,24 +4,56 @@
     display: flex;
     flex-direction: column;
     align-items: center;
+    @include tablet {
+      flex-direction: row;
+      justify-content: space-between;
+      flex-wrap: wrap;
+    }
     .item:nth-child(even) {
       flex-direction: row-reverse;
+      @include tablet {
+        flex-direction: column;
+      }
       .col-img {
         margin-left: 60px;
+        @include tablet {
+          margin-left: 0;
+        }
       }
     }
     .item:nth-child(odd) {
       .col-img {
         margin-right: 60px;
+        @include tablet {
+          margin-right: 0;
+        }
       }
     }
     .item {
       padding: 90px 66px;
       background-color: #e8eee9;
       border-radius: 16px;
-      width: 1000px;
+      max-width: 1000px;
       display: flex;
       margin-bottom: 25px;
+      @include desktop {
+        padding: 60px 40px;
+        border-radius: 13px;
+        max-width: 900px;
+      }
+      @include pretablet {
+        padding: 50px 30px;
+        border-radius: 13px;
+        max-width: 840px;
+      }
+      @include tablet {
+        flex-direction: column;
+        width: 49%;
+        padding: 20px;
+      }
+      @include premobile {
+        width: 100%;
+      }
       .col-img {
         .img-section {
           background-color: #9ad1ca;
@@ -30,6 +62,9 @@
 
           display: flex;
           justify-content: flex-end;
+          @include tablet {
+            width: 100%;
+          }
         }
 
         img {
@@ -37,21 +72,32 @@
           height: 337px;
           object-fit: cover;
           border-radius: 8px;
+          @include tablet {
+            width: 100%;
+          }
         }
       }
       .col-info {
-        width: 733px;
+        max-width: 733px;
+
         h3 {
           color: #030303;
           font-size: 30px;
           margin-bottom: 12px;
           font-family: p-semibold;
+          @include tablet {
+            margin-top: 10px;
+            font-size: 25px;
+          }
         }
         p {
           color: #030303;
           font-size: 16px;
           font-family: p-medium;
-          width: 460px;
+          max-width: 460px;
+          @include tablet {
+            font-size: 12px;
+          }
         }
         a {
           border-radius: 23px;
@@ -63,6 +109,13 @@
           padding: 10px 16px;
           text-decoration: none;
           transition: all ease-in-out 0.5s;
+          @include tablet {
+            font-size: 12px;
+            text-align: center;
+            display: inline-block;
+            width: 100%;
+            padding: 7px 8px;
+          }
           &:hover {
             background-color: #e3cf88;
             color: #282d20;

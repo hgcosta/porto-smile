@@ -41,10 +41,16 @@
     .content-depoimentos-info-geral {
       display: flex;
       align-items: center;
+      @include tablet {
+        flex-direction: column;
+      }
     }
     .col-info {
       position: relative;
       width: 50%;
+      @include tablet {
+        width: 100%;
+      }
       .itens-principal {
         h4 {
           color: #ffffff;
@@ -70,6 +76,11 @@
         background-color: #36a39587;
         top: -140px;
         right: -195px;
+        @include tablet {
+          top: 170px;
+          right: 145px;
+          padding: 10px;
+        }
         h5 {
           font-size: 14px;
           font-family: p-medium;
@@ -101,6 +112,11 @@
         background-color: #36a39587;
         bottom: -144px;
         right: -295px;
+        @include tablet {
+          bottom: -434px;
+          right: 15px;
+          padding: 10px;
+        }
         h5 {
           font-size: 14px;
           font-family: p-medium;
@@ -127,11 +143,18 @@
       width: 500px;
       display: flex;
       justify-content: flex-end;
+      @include tablet {
+        width: 100%;
+      }
       img {
         width: 267px;
         height: 476px;
         object-fit: cover;
         object-position: center;
+        @include tablet {
+          width: 225px;
+          height: 400px;
+        }
       }
     }
   }

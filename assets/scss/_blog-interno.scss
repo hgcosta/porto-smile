@@ -51,6 +51,9 @@
       object-position: center;
       border-radius: 12px;
       margin-bottom: 25px;
+      @include tablet {
+        height: 254px;
+      }
     }
     p {
       font-family: p-regular;

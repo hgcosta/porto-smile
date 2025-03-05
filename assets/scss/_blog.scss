@@ -18,20 +18,32 @@
         transition: all ease-in-out 0.5s;
         border: solid 1px #f5f5f5;
         border-radius: 7px;
+        @include pretablet {
+          flex-direction: column;
+        }
         &:hover {
           border: solid 1px #d9d9d9;
         }
         .col-img {
           width: max-content;
+          @include pretablet {
+            width: 100%;
+          }
           img {
             width: 315px;
             height: 191px;
             object-fit: cover;
             border-radius: 7px;
+            @include pretablet {
+              width: 100%;
+            }
           }
         }
         .col-info {
           padding: 20px 25px;
+          @include pretablet {
+            padding: 20px 0;
+          }
           h3 {
             font-family: p-bold;
             font-size: 20px;

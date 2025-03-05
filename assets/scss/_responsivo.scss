@@ -1,8 +1,10 @@
 $sm-mobile: 340px;
 $mobile: 600px;
+$premobile: 770px;
 $tablet: 900px;
-$desktop: 1025px;
-$lg: 1199px;
+$pretablet: 995px;
+$desktop: 1020px;
+$lg: 1200px;
 $big: 1750px;
 /* MIXINS RESPONSIVO */
 @mixin sm-mobile {
@@ -15,8 +17,18 @@ $big: 1750px;
     @content;
   }
 }
+@mixin premobile {
+  @media only screen and (max-width: $premobile) {
+    @content;
+  }
+}
 @mixin tablet {
   @media only screen and (max-width: $tablet) {
+    @content;
+  }
+}
+@mixin pretablet {
+  @media only screen and (max-width: $pretablet) {
     @content;
   }
 }

@@ -53,7 +53,7 @@
     <p class="chamada">Todos os tratamentos são realizados exclusivamente por médicos qualificados, garantindo segurança e resultados naturais.</p>
     <div class="content-procedimento-destaque container">
         <div class="row content-flex">
-            <div class="">
+            <div class="navs-itens-estetica">
                 <div class="nav flex-column nav-pills" id="v-pills-tab" role="tablist" aria-orientation="vertical">
                     <button class="item-nav active" id="v-toxina-tab" data-toggle="pill" data-target="#v-toxina" type="button" role="tab" aria-controls="v-toxina" aria-selected="true"><p>Toxina Botulínica </br>(Botox)</p></button>
                     <button class="item-nav" id="v-preenchimento-tab" data-toggle="pill" data-target="#v-preenchimento" type="button" role="tab" aria-controls="v-preenchimento" aria-selected="false"><p>Preenchimento com Ácido Hialurónico</p></button>
@@ -63,15 +63,15 @@
 
                 </div>
             </div>
-            <div class="col-9">
+            <div class="col-9 col-infos">
                 <div class="tab-content" id="v-pills-tabContent">
                     <div class="tab-pane fade show active" id="v-toxina" role="tabpanel" aria-labelledby="v-toxina-tab">
                         <h4>Toxina Botulínica (Botox)</h4>
                         <p>Redução de rugas e linhas de expressão</p>
                         <img src="<?php echo get_stylesheet_directory_uri(); ?>/assets/img/estetico/botox.png" alt="Toxina Botulínica (Botox)">
                         <div class="agendar">
-                            <a class="btn-agendar" href="">Agendar avaliação gratuita</a>
-                            <a class="link-saiba" href="<?php bloginfo('url') ?>/bioestimuladores">Saiba mais</a>
+                            <a class="btn-agendar" href="<?php bloginfo('url') ?>/contato/">Agendar avaliação gratuita</a>
+                            <a class="link-saiba" href="">Saiba mais</a>
                         </div>
                     </div>
                     <div class="tab-pane fade" id="v-preenchimento" role="tabpanel" aria-labelledby="v-preenchimento-tab">
@@ -79,8 +79,8 @@
                         <p>Melhoria do volume e contorno facial</p>
                         <img src="<?php echo get_stylesheet_directory_uri(); ?>/assets/img/estetico/preenchimento.png" alt="Preenchimento com Ácido Hialurónico">
                         <div class="agendar">
-                            <a class="btn-agendar" href="">Agendar avaliação gratuita</a>
-                            <a class="link-saiba" href="<?php bloginfo('url') ?>/bioestimuladores">Saiba mais</a>
+                            <a class="btn-agendar" href="<?php bloginfo('url') ?>/contato/">Agendar avaliação gratuita</a>
+                            <a class="link-saiba" href="">Saiba mais</a>
                         </div>
                     </div>
                     <div class="tab-pane fade" id="v-peelings" role="tabpanel" aria-labelledby="v-peelings-tab">
@@ -88,8 +88,8 @@
                         <p>Renovação celular para uma pele mais saudável</p>
                         <img src="<?php echo get_stylesheet_directory_uri(); ?>/assets/img/estetico/peeling.png" alt="Peelings Químicos">
                         <div class="agendar">
-                            <a class="btn-agendar" href="">Agendar avaliação gratuita</a>
-                            <a class="link-saiba" href="<?php bloginfo('url') ?>/bioestimuladores">Saiba mais</a>
+                            <a class="btn-agendar" href="<?php bloginfo('url') ?>/contato/">Agendar avaliação gratuita</a>
+                            <a class="link-saiba" href="">Saiba mais</a>
                         </div>
                     </div>
                     <div class="tab-pane fade" id="v-skinboosters" role="tabpanel" aria-labelledby="v-skinboosters-tab">
@@ -97,8 +97,8 @@
                         <p>Hidratação profunda e melhoria da qualidade da pele</p>
                         <img src="<?php echo get_stylesheet_directory_uri(); ?>/assets/img/estetico/skin.png" alt="Skinboosters">
                         <div class="agendar">
-                            <a class="btn-agendar" href="">Agendar avaliação gratuita</a>
-                            <a class="link-saiba" href="<?php bloginfo('url') ?>/bioestimuladores">Saiba mais</a>
+                            <a class="btn-agendar" href="<?php bloginfo('url') ?>/contato/">Agendar avaliação gratuita</a>
+                            <a class="link-saiba" href="">Saiba mais</a>
                         </div>
                     </div>
                     <div class="tab-pane fade" id="v-bioestimuladores" role="tabpanel" aria-labelledby="v-bioestimuladores-tab">
@@ -106,8 +106,8 @@
                         <p>Firmeza e efeito lifting natural</p>
                         <img src="<?php echo get_stylesheet_directory_uri(); ?>/assets/img/estetico/bio.png" alt="Bioestimuladores">
                         <div class="agendar">
-                            <a class="btn-agendar" href="">Agendar avaliação gratuita</a>
-                            <a class="link-saiba" href="<?php bloginfo('url') ?>/bioestimuladores">Saiba mais</a>
+                            <a class="btn-agendar" href="<?php bloginfo('url') ?>/contato/">Agendar avaliação gratuita</a>
+                            <a class="link-saiba" href="">Saiba mais</a>
                         </div>
                     </div>
                 </div>
@@ -178,6 +178,9 @@ $('.owl-carousel').owlCarousel({
             items:1
         },
         600:{
+            items:1
+        },
+        900:{
             items:2
         },
         1000:{
