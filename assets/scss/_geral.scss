@@ -5,7 +5,9 @@
     padding-top: 87px;
     padding-bottom: 25px;
     position: relative;
-
+    @include tablet {
+      overflow-x: hidden;
+    }
     h4 {
       color: #e8eee9;
       font-size: 20px;
@@ -45,11 +47,23 @@
     left: 456px;
     width: 103px;
     height: 101px;
+    @include desktop {
+      top: 110px;
+      left: 426px;
+      width: 73px;
+      height: 70px;
+    }
     @include tablet {
-      top: 140px;
-      left: 256px;
+      top: 110px;
+      left: 336px;
+      width: 73px;
+      height: 73px;
+    }
+    @include mobile {
+      top: 110px;
+      left: 326px;
       width: 43px;
-      height: 42px;
+      height: 43px;
     }
   }
   #icon-equipa03 {
@@ -58,6 +72,14 @@
     left: 762px;
     width: 82px;
     height: 79px;
+    @include desktop {
+      left: 650px;
+    }
+    @include pretablet {
+      width: 62px;
+      height: 59px;
+      left: 580px;
+    }
     @include tablet {
       display: none;
     }
@@ -65,9 +87,17 @@
   #icon-equipa04 {
     position: absolute;
     top: 110px;
-    left: 1018px;
+    left: 948px;
     width: 82px;
     height: 79px;
+    @include desktop {
+      left: 780px;
+      width: 65px;
+      height: 60px;
+    }
+    @include pretablet {
+      left: 640px;
+    }
     @include tablet {
       display: none;
     }
@@ -90,4 +120,25 @@
       }
     }
   }
+}
+
+.page-template-page-depoimentos {
+  .hero-interno {
+    background-color: #b7d3bd;
+  }
+}
+
+.trp-ls-shortcode-current-language {
+  background: transparent !important;
+  border: none !important;
+}
+
+.trp-language-switcher.trp-language-switcher-container {
+  width: max-content !important;
+}
+
+.trp-ls-shortcode-language {
+  padding: 0 !important;
+  background: #e3ece5 !important;
+  max-width: max-content;
 }

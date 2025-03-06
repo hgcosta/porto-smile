@@ -39,6 +39,9 @@
           width: 450px;
           margin-bottom: 25px;
         }
+        @include tablet {
+          width: 100%;
+        }
       }
       h3 {
         color: #f4f4f4;

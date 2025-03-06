@@ -14,7 +14,9 @@
 <section class="lista-blog">
     <div class="container">
         <div class="buscador">
-
+            <div class="form-busca">
+                <?php echo do_shortcode( '[searchandfilter submit_label="" search_placeholder="Buscar" post_types="post" fields="search"]' ); ?>
+            </div>
         </div>
         <div class="ultimos">
             <h4>Últimos posts</h4>

@@ -13,6 +13,8 @@
                 <li><a href="<?php bloginfo('url') ?>/blog">Blog</a></li>
                 <li><a href="<?php bloginfo('url') ?>/contato">Contato</a></li>
                 <li class="agendar"><a href="<?php bloginfo('url') ?>/contato">Agendar consulta</a></li>
+                <li class="linguagem"><?php echo do_shortcode(' [language-switcher]');?></li>
+            
             </ul>
         </nav>
     </div>

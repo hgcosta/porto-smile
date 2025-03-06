@@ -194,6 +194,9 @@
       width: 170px;
       margin: 0 0.5rem 0.5rem 0.5rem;
     }
+    @include mobile {
+      width: 300px;
+    }
     p {
       margin-bottom: 0;
       text-align: left;

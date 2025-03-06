@@ -31,7 +31,7 @@
         <a href="<?php bloginfo('url') ?>/equipa/">
             <article class="item">
                 <h4>Equipa de especialistas</h4>
-                <p>Texto curto aqui sobre especialistas</p>
+                <p>Todos os tratamentos são realizados exclusivamente por médicos qualificados.</p>
                 <img src="<?php echo get_stylesheet_directory_uri(); ?>/assets/icons/seta-hero.svg" alt="arrow click">
             </article>
         </a>
@@ -56,7 +56,7 @@
         <a href="<?php bloginfo('url') ?>/equipa/">
             <article class="item">
                 <h4>Equipa de especialistas</h4>
-                <p>Texto curto aqui sobre especialistas</p>
+                <p>Todos os tratamentos são realizados exclusivamente por médicos qualificados.</p>
                 <img src="<?php echo get_stylesheet_directory_uri(); ?>/assets/icons/seta-hero.svg" alt="arrow click">
             </article>
         </a>
@@ -92,7 +92,7 @@
             <article>
                 <h5>Medicina dentária</h5>
                 <img class="icon-servico" src="<?php echo get_stylesheet_directory_uri(); ?>/assets/icons/dentaria-icon.png" alt="Medicina dentária">
-                <p>Texto curto sobre essa modalidade texto curso sobre essa modalidade</p>
+                <p>Medicina dentária é a área da saúde responsável pelo diagnóstico, prevenção e tratamento de…</p>
                 <img class="arrow" src="<?php echo get_stylesheet_directory_uri(); ?>/assets/icons/seta-hero.svg" alt="" class="icon-seta">
             </article>
         </a>
@@ -100,7 +100,7 @@
             <article>
                 <h5>Ortodontia</h5>
                 <img class="icon-servico" src="<?php echo get_stylesheet_directory_uri(); ?>/assets/icons/ortodontia-icon.png" alt="Ortodontia">
-                <p>Texto curto sobre essa modalidade texto curso sobre essa modalidade</p>
+                <p>Ortodontia é a especialidade da medicina dentária que diagnostica, previne e corrige o alinhamento irregular dos dentes e…</p>
                 <img class="arrow"  src="<?php echo get_stylesheet_directory_uri(); ?>/assets/icons/seta-hero.svg" alt="" class="icon-seta">
             </article>
         </a>
@@ -108,7 +108,7 @@
             <article>
                 <h5>Periodontologia</h5>
                 <img class="icon-servico" src="<?php echo get_stylesheet_directory_uri(); ?>/assets/icons/periodontologia-icon.png" alt="Periodontologia">
-                <p>Texto curto sobre essa modalidade texto curso sobre essa modalidade</p>
+                <p>Periodontologia é a especialidade da medicina dentária focada na prevenção, diagnóstico e tratamento das…</p>
                 <img class="arrow"  src="<?php echo get_stylesheet_directory_uri(); ?>/assets/icons/seta-hero.svg" alt="" class="icon-seta">
             </article>
         </a>
@@ -116,7 +116,7 @@
         <article>
             <h5>Endodontia</h5>
             <img class="icon-servico" src="<?php echo get_stylesheet_directory_uri(); ?>/assets/icons/endon-icon.png" alt="Endodontia">
-            <p>Texto curto sobre essa modalidade texto curso sobre essa modalidade</p>
+            <p>Endodontia é a especialidade da medicina dentária que trata doenças e lesões na polpa dentária, o tecido interno dos…</p>
             <img class="arrow"  src="<?php echo get_stylesheet_directory_uri(); ?>/assets/icons/seta-hero.svg" alt="" class="icon-seta">
         </article>
        </a>
@@ -124,7 +124,7 @@
         <article>
             <h5>Estetica fácial</h5>
             <img class="icon-servico" src="<?php echo get_stylesheet_directory_uri(); ?>/assets/icons/estetica-icon.png" alt="Estetica fácial">
-            <p>Texto curto sobre essa modalidade texto curso sobre essa modalidade</p>
+            <p>Estética facial na medicina dentária envolve procedimentos que melhoram a harmonia do rosto, complementando…</p>
             <img class="arrow"  src="<?php echo get_stylesheet_directory_uri(); ?>/assets/icons/seta-hero.svg" alt="" class="icon-seta">
         </article>
        </a>

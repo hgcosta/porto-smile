@@ -70,3 +70,46 @@
     }
   }
 }
+
+.buscador {
+  .form-busca {
+    ul {
+      padding: 0;
+      li {
+        padding: 0;
+        position: relative;
+      }
+      input[type="text"] {
+        width: 128px;
+        height: 40px;
+        background-color: transparent;
+        border: solid 1px #e4e6e7;
+        border-radius: 4px;
+        padding: 10px 8px;
+        font-family: p-regular;
+        color: #282d20;
+        font-size: 14px;
+        &:focus {
+          outline: none;
+          width: 428px;
+        }
+      }
+      input[type="text"]::placeholder {
+        color: #282d20;
+        font-size: 14px;
+      }
+      input[type="submit"] {
+        background: url("../icons/icon-pesquisa.png");
+        border: none;
+        width: 30px;
+        height: 40px;
+        background-repeat: no-repeat;
+        background-size: 100%;
+        background-position: center;
+        position: absolute;
+        left: -32px;
+        top: -25px;
+      }
+    }
+  }
+}

@@ -15,6 +15,11 @@
 html {
   scroll-behavior: smooth;
 }
+body {
+  @include tablet {
+    overflow-x: hidden;
+  }
+}
 @font-face {
   font-family: p-medium;
   src: url(../css/fonts/Poppins-Medium.ttf);
