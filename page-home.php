@@ -180,28 +180,31 @@
     <h3>Equipa</h3>
     <div class="container contet-equipa">
         <article>
-            <img class="img-equipa" src="<?php echo get_stylesheet_directory_uri(); ?>/assets/img/equipa-01.png" alt="">
-            <div class="legenda">
-                <h5>Nome do profissional</h5>
-                <p>Texto curto aqui sobre o especialista. Texto curto aqui sobre o especialista</p>
-                <img class="seta" src="<?php echo get_stylesheet_directory_uri(); ?>/assets/icons/seta-hero.svg" alt="">
-            </div>
+           <a href="<?php bloginfo('url') ?>/equipa/#drelton">
+                <img class="img-equipa" src="<?php echo get_stylesheet_directory_uri(); ?>/assets/img/equipa-01.png" alt="">
+                <div class="legenda">
+                    <h5>Dr Elton Dias</h5>
+                    <img class="seta" src="<?php echo get_stylesheet_directory_uri(); ?>/assets/icons/seta-hero.svg" alt="">
+                </div>
+           </a>
         </article>
         <article>
-            <img class="img-equipa" src="<?php echo get_stylesheet_directory_uri(); ?>/assets/img/equipa-02.png" alt="">
-            <div class="legenda">
-                <h5>Nome do profissional</h5>
-                <p>Texto curto aqui sobre o especialista. Texto curto aqui sobre o especialista</p>
-                <img class="seta" src="<<?php echo get_stylesheet_directory_uri(); ?>/assets/icons/seta-hero.svg" alt="">
-            </div>
+           <a href="<?php bloginfo('url') ?>/equipa/#draaline">
+                <img class="img-equipa" src="<?php echo get_stylesheet_directory_uri(); ?>/assets/img/equipa-02.png" alt="">
+                <div class="legenda">
+                    <h5>Dra Aline Calvete</h5>
+                   <img class="seta" src="<?php echo get_stylesheet_directory_uri(); ?>/assets/icons/seta-hero.svg" alt="">
+                </div>
+           </a>
         </article>
         <article>
+          <a href="<?php bloginfo('url') ?>/equipa/#dracreusa">
             <img class="img-equipa" src="<?php echo get_stylesheet_directory_uri(); ?>/assets/img/equipa-03.png" alt="">
             <div class="legenda">
-                <h5>Nome do profissional</h5>
-                <p>Texto curto aqui sobre o especialista. Texto curto aqui sobre o especialista</p>
+                <h5>Dra Creusa D'antona</h5>
                 <img class="seta" src="<?php echo get_stylesheet_directory_uri(); ?>/assets/icons/seta-hero.svg" alt="">
             </div>
+          </a>
         </article>
     </div>
 </section>

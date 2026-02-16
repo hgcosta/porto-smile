@@ -73,7 +73,7 @@
         <h3>Rotina</h3>
        <div class="rotinas-content">
         <article class="item">
-            <a href="">
+            <a href="https://www.instagram.com/p/DEDQTOUocds/" target="_blank">
                 <img src="<?php echo get_stylesheet_directory_uri(); ?>/assets/img/servicos/rotina-01.png" alt="">
             </a>
             <div class="icon-rotina">
@@ -81,7 +81,7 @@
             </div>
         </article>
         <article class="item">
-            <a href="">
+            <a href="https://www.instagram.com/reels/Cy6VpdlNtYt/" target="blank">
                 <img src="<?php echo get_stylesheet_directory_uri(); ?>/assets/img/servicos/rotina-02.png" alt="">
             </a>
             <div class="icon-rotina">
@@ -89,7 +89,7 @@
             </div>
         </article>
         <article class="item">
-            <a href="">
+            <a href="https://www.instagram.com/reels/CyiOdXVN7UP/" target="_blank">
                 <img src="<?php echo get_stylesheet_directory_uri(); ?>/assets/img/servicos/rotina-03.png" alt="">
             </a>
             <div class="icon-rotina">
@@ -97,7 +97,7 @@
             </div>
         </article>
         <article class="item">
-            <a href="">
+            <a href="https://www.instagram.com/reels/C7g6TCItqy5/" target="_blank">
                 <img src="<?php echo get_stylesheet_directory_uri(); ?>/assets/img/servicos/rotina-04.png" alt="">
             </a>
             <div class="icon-rotina">
@@ -105,7 +105,7 @@
             </div>
         </article>
         <article class="item">
-            <a href="">
+            <a href="https://www.instagram.com/reels/C3965fiO0Qd/" target="_blank">
                 <img src="<?php echo get_stylesheet_directory_uri(); ?>/assets/img/servicos/rotina-05.png" alt="">
             </a>
             <div class="icon-rotina">

@@ -245,6 +245,10 @@
       }
       .col-infos-double {
         article {
+          a {
+            text-decoration: none;
+            color: #030303;
+          }
           width: 189px;
           height: 168px;
           border-radius: 8px;

@@ -34,7 +34,7 @@
             </ul>
             <a href="">Agendar consulta</a>
         </div>
-        <!-- <div class="col-mapa">
+        <div class="col-mapa">
             <h4>Mapa do site</h4>
             <ul class="list-unstyled">
                 <li><a href="<?php bloginfo('url') ?>/servicos/">Serviços</a></li>
@@ -42,16 +42,15 @@
                 <li><a href="<?php bloginfo('url') ?>/equipa/">Equipa</a></li>
                 <li><a href="<?php bloginfo('url') ?>/blog/">Blog</a></li>
                 <li><a href="<?php bloginfo('url') ?>/contato/">Contato</a></li>
-               
             </ul>
-        </div> -->
+        </div> 
         <div class="col-termos">
-            <!-- <h4>Termos</h4> -->
-            <!-- <ul class="list-unstyled">
-                <li><a href="#">Política de privacidade</a></li>
-                <li><a href="#">Política de cookies e redes sociais</a></li>
+            <h4>Termos</h4>
+             <ul class="list-unstyled">
+                <li><a href="<?php bloginfo('url') ?>/contato/politicas/">Política de privacidade</a></li>
+                <li><a href="<?php bloginfo('url') ?>/contato/politicas/">Política de cookies e redes sociais</a></li>
                 <li><a href="https://www.livroreclamacoes.pt/Inicio/" target="_blank">Livro de reclamações</a></li>
-            </ul> -->
+            </ul> 
             <div class="item-social">
                 <h4>Redes sociais</h4>
                 <ul class="list-unstyled social">

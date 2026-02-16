@@ -21,8 +21,7 @@
             </div>
             <div class="col-info">
                 <h3>Dr. Elton Dias</h3>
-                <p>Breve currículo breve currículo breve currículo breve currículo breve currículo breve currículo breve currículo breve currículo breve currículo breve currículo breve currículo breve currículo breve currículo breve currículo breve currículo breve currículo breve currículo breve currículo breve currículo breve currículo breve currículo breve currículo</p>
-                <a href="<?php bloginfo('url') ?>/contato/">Agendar avaliação com este profissional</a>
+                <a href="<?php bloginfo('url') ?>/contato/">Agendar avaliação</a>
             </div>
         </article>
         <article class="item">
@@ -33,8 +32,7 @@
             </div>
             <div class="col-info">
                 <h3>Dra. Creusa</h3>
-                <p>Breve currículo breve currículo breve currículo breve currículo breve currículo breve currículo breve currículo breve currículo breve currículo breve currículo breve currículo breve currículo breve currículo breve currículo breve currículo breve currículo breve currículo breve currículo breve currículo breve currículo breve currículo breve currículo</p>
-                <a href="<?php bloginfo('url') ?>/contato/">Agendar avaliação com este profissional</a>
+                <a href="<?php bloginfo('url') ?>/contato/">Agendar avaliação</a>
             </div>
         </article>
         <article class="item">
@@ -45,8 +43,7 @@
             </div>
             <div class="col-info">
                 <h3>Dra. Rafa</h3>
-                <p>Breve currículo breve currículo breve currículo breve currículo breve currículo breve currículo breve currículo breve currículo breve currículo breve currículo breve currículo breve currículo breve currículo breve currículo breve currículo breve currículo breve currículo breve currículo breve currículo breve currículo breve currículo breve currículo</p>
-                <a href="<?php bloginfo('url') ?>/contato/">Agendar avaliação com este profissional</a>
+                <a href="<?php bloginfo('url') ?>/contato/">Agendar avaliação</a>
             </div>
         </article>
     </div>

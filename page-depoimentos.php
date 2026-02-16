@@ -40,7 +40,7 @@
                 </div>
             </div>
             <div class="col-video">
-                <a href=""><img src="<?php echo get_stylesheet_directory_uri(); ?>/assets/img/depoimentos-img.png" alt=""></a>
+                <a href="https://www.instagram.com/p/DCpIfwehiAc/" target="_blank"><img src="<?php echo get_stylesheet_directory_uri(); ?>/assets/img/depoimentos-img.png" alt=""></a>
             </div>
         </div>
     </div>

@@ -71,7 +71,7 @@
                         <img src="<?php echo get_stylesheet_directory_uri(); ?>/assets/img/estetico/botox.png" alt="Toxina Botulínica (Botox)">
                         <div class="agendar">
                             <a class="btn-agendar" href="<?php bloginfo('url') ?>/contato/">Agendar avaliação gratuita</a>
-                            <a class="link-saiba" href="">Saiba mais</a>
+                            
                         </div>
                     </div>
                     <div class="tab-pane fade" id="v-preenchimento" role="tabpanel" aria-labelledby="v-preenchimento-tab">
@@ -80,7 +80,7 @@
                         <img src="<?php echo get_stylesheet_directory_uri(); ?>/assets/img/estetico/preenchimento.png" alt="Preenchimento com Ácido Hialurónico">
                         <div class="agendar">
                             <a class="btn-agendar" href="<?php bloginfo('url') ?>/contato/">Agendar avaliação gratuita</a>
-                            <a class="link-saiba" href="">Saiba mais</a>
+                            
                         </div>
                     </div>
                     <div class="tab-pane fade" id="v-peelings" role="tabpanel" aria-labelledby="v-peelings-tab">
@@ -89,7 +89,7 @@
                         <img src="<?php echo get_stylesheet_directory_uri(); ?>/assets/img/estetico/peeling.png" alt="Peelings Químicos">
                         <div class="agendar">
                             <a class="btn-agendar" href="<?php bloginfo('url') ?>/contato/">Agendar avaliação gratuita</a>
-                            <a class="link-saiba" href="">Saiba mais</a>
+                            
                         </div>
                     </div>
                     <div class="tab-pane fade" id="v-skinboosters" role="tabpanel" aria-labelledby="v-skinboosters-tab">
@@ -98,7 +98,7 @@
                         <img src="<?php echo get_stylesheet_directory_uri(); ?>/assets/img/estetico/skin.png" alt="Skinboosters">
                         <div class="agendar">
                             <a class="btn-agendar" href="<?php bloginfo('url') ?>/contato/">Agendar avaliação gratuita</a>
-                            <a class="link-saiba" href="">Saiba mais</a>
+                            
                         </div>
                     </div>
                     <div class="tab-pane fade" id="v-bioestimuladores" role="tabpanel" aria-labelledby="v-bioestimuladores-tab">
@@ -107,7 +107,7 @@
                         <img src="<?php echo get_stylesheet_directory_uri(); ?>/assets/img/estetico/bio.png" alt="Bioestimuladores">
                         <div class="agendar">
                             <a class="btn-agendar" href="<?php bloginfo('url') ?>/contato/">Agendar avaliação gratuita</a>
-                            <a class="link-saiba" href="">Saiba mais</a>
+                            
                         </div>
                     </div>
                 </div>

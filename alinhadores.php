@@ -3,7 +3,7 @@
         <div class="col-info">
             <h3>Alinhadores invisíveis</h3>
             <p>São dispositivos ortodônticos transparentes, feitos de plástico resistente e personalizado para corrigir desalinhamentos dentários. São uma alternativa discreta aos aparelhos fixos tradicionais e têm ganho popularidade devido à sua eficiência e conforto.</p>
-            <a href="">Saiba mais</a>
+            <a href="<?php bloginfo('url') ?>/contato/">Saiba mais</a>
             <article class="alinhadores-item">
                 <h5>Testemunho de paciente</h5>
                 <p>Texto falando sobre a experiência de uso</p>
