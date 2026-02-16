@@ -81,6 +81,9 @@
           right: 145px;
           padding: 10px;
         }
+        @include mobile {
+          display: none;
+        }
         h5 {
           font-size: 14px;
           font-family: p-medium;
@@ -116,6 +119,9 @@
           bottom: -434px;
           right: 15px;
           padding: 10px;
+        }
+        @include mobile {
+          display: none;
         }
         h5 {
           font-size: 14px;

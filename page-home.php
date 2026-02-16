@@ -67,14 +67,18 @@
         <div class="col-double">
             <div class="col-infos-double">
                 <article>
-                    <h4>+20</h4>
-                    <p>Anos de experiência</p>
-                    <img src="<?php echo get_stylesheet_directory_uri(); ?>/assets/icons/seta-hero.svg" alt="arrow click">
+                   <a href="<?php bloginfo('url') ?>/equipa/">
+                        <h4>+20</h4>
+                        <p>Anos de experiência</p>
+                        <img src="<?php echo get_stylesheet_directory_uri(); ?>/assets/icons/seta-hero.svg" alt="arrow click">
+                   </a>
                 </article>
                 <article>
-                    <h4>+10k</h4>
+                   <a href="<?php bloginfo('url') ?>/depoimentos/">
+                    <h4>+5k</h4>
                     <p>Clientes satisfeitos</p>
                     <img src="<?php echo get_stylesheet_directory_uri(); ?>/assets/icons/seta-hero.svg" alt="arrow click">
+                   </a>
                 </article>
             </div>
             <div class="col-img-double">
@@ -146,18 +150,27 @@
         </div>
             <div class="content-imgs-tratamentos">
                 <div class="item">
-                    <a href="">
-                        <img src="<?php echo get_stylesheet_directory_uri(); ?>/assets/img/carrosel-cuidado-01.png" alt="">
+                    <a href="https://www.instagram.com/p/DDFeYWrRjEU/" target="_blank">
+                        <img class="img-insta" src="<?php echo get_stylesheet_directory_uri(); ?>/assets/img/carrosel-cuidado-01.png" alt="">
+                        <div class="icon">
+                            <img src="<?php echo get_stylesheet_directory_uri(); ?>/assets/icons/icon-play.png" alt="">
+                        </div>
                     </a>
                 </div>
                 <div class="item">
-                    <a href="">
-                        <img src="<?php echo get_stylesheet_directory_uri(); ?>/assets/img/carrosel-cuidado-02.png" alt="">
+                    <a href="https://www.instagram.com/p/C5B-oOftsl5/" target="_blank">
+                        <img  class="img-insta" src="<?php echo get_stylesheet_directory_uri(); ?>/assets/img/carrosel-cuidado-02.png" alt="">
+                        <div class="icon">
+                            <img src="<?php echo get_stylesheet_directory_uri(); ?>/assets/icons/icon-play.png" alt="">
+                        </div>
                     </a>
                 </div>
                 <div class="item">
-                    <a href="">
-                        <img src="<?php echo get_stylesheet_directory_uri(); ?>/assets/img/carrosel-cuidado-03.png" alt="">
+                    <a href="https://www.instagram.com/p/C6HHiQUtW-p/" target="_blank">
+                        <img  class="img-insta" src="<?php echo get_stylesheet_directory_uri(); ?>/assets/img/carrosel-cuidado-03.png" alt="">
+                        <div class="icon">
+                            <img src="<?php echo get_stylesheet_directory_uri(); ?>/assets/icons/icon-play.png" alt="">
+                        </div>
                     </a>
                 </div>
         </div>

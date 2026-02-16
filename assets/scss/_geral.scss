@@ -131,14 +131,26 @@
 .trp-ls-shortcode-current-language {
   background: transparent !important;
   border: none !important;
+  padding: 0 !important;
 }
 
 .trp-language-switcher.trp-language-switcher-container {
   width: max-content !important;
+  display: flex;
+  align-items: center;
 }
 
 .trp-ls-shortcode-language {
   padding: 0 !important;
   background: #e3ece5 !important;
   max-width: max-content;
+}
+.trp-language-switcher > div > a {
+  padding: 0 !important;
+}
+
+.container {
+  @include mobile {
+    padding: 0 20px;
+  }
 }

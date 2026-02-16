@@ -1,7 +1,7 @@
 <header>
     <div class="container content-header">
         <div class="logo">
-            <a href="<?php bloginfo('url') ?>/home"><img src="<?php echo get_stylesheet_directory_uri(); ?>/assets/icons/logo.png" alt="Poto Smile Clinic"></a>
+            <a href=""><img src="<?php echo get_stylesheet_directory_uri(); ?>/assets/icons/logo.png" alt="Poto Smile Clinic"></a>
         </div>
         <nav>
             <ul class="list-unstyled">

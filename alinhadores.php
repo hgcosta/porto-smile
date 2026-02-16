@@ -16,7 +16,9 @@
             </article>
         </div>
         <div class="col-img">
-            <img src="<?php echo get_stylesheet_directory_uri(); ?>/assets/img/img-alinhamento.png" alt="">
+            <div class="img-alinhadores">
+                <img src="<?php echo get_stylesheet_directory_uri(); ?>/assets/img/img-alinhamento.png" alt="">
+            </div>
         </div>
     </div>
 </section>

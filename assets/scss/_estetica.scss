@@ -23,6 +23,12 @@
       img {
         width: 267px;
         height: 337px;
+        @include mobile {
+          width: 100%;
+          object-fit: cover;
+          border-radius: 3px;
+          height: 435px;
+        }
       }
     }
     .col-info {
@@ -196,10 +202,16 @@
     }
     @include mobile {
       width: 300px;
+      @include tablet {
+        width: 100%;
+      }
     }
     p {
       margin-bottom: 0;
       text-align: left;
+      @include mobile {
+        font-size: 0.9rem;
+      }
     }
   }
   .nav-pills {
@@ -315,6 +327,9 @@
       width: 322px;
       height: 233px;
       position: relative;
+      @include tablet {
+        width: 100%;
+      }
       h4 {
         color: #ffffff;
         font-size: 14px;

@@ -69,10 +69,13 @@
       margin: 0 0.5rem 0.5rem 0.5rem;
     }
     @include mobile {
-      width: 300px;
+      width: 100%;
     }
     p {
       margin-bottom: 0;
+      @include mobile {
+        font-size: 0.95rem;
+      }
     }
   }
   .nav-pills {
@@ -164,6 +167,7 @@
     flex-wrap: wrap;
     @include tablet {
       flex-wrap: wrap;
+      justify-content: center;
     }
     .item {
       width: 196px;
