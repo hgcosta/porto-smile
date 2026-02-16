@@ -12,11 +12,8 @@ O tema foi projetado com foco em **performance, SEO e experiência do usuário**
 
 - ✅ Design responsivo (mobile-first)
 - ✅ Otimizado para SEO
-- ✅ Compatível com Gutenberg
-- ✅ Suporte a Elementor (opcional)
 - ✅ Carregamento rápido
 - ✅ Código limpo e organizado
-- ✅ Compatível com WooCommerce
 - ✅ Integração com redes sociais
 - ✅ Área personalizada para serviços odontológicos
 
@@ -72,11 +69,8 @@ Após ativar o tema:
 
 ## 🔌 Plugins Recomendados
 
-- Elementor
+- Advenced Custom Field
 - Contact Form 7
-- Yoast SEO ou Rank Math
-- WP Super Cache / LiteSpeed Cache
-- WooCommerce (opcional)
 
 ---
 
@@ -86,6 +80,7 @@ Após ativar o tema:
 porto-smile/
 ├── assets/
 │   ├── css/
+│   ├── scss/
 │   ├── js/
 │   └── images/
 ├── inc/
@@ -102,17 +97,9 @@ porto-smile/
 
 Você pode personalizar o tema através de:
 
-- Customizer do WordPress
-- Child Theme (recomendado)
-- Hooks e filtros do WordPress
+- Advenced Custom Fields
 
 ---
-
-## 🔒 Boas Práticas
-
-- Utilize sempre um **Child Theme** para modificações.
-- Mantenha WordPress e plugins atualizados.
-- Utilize plugins de cache para melhor performance.
 
 ---
 
